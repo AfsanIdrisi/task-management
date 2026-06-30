@@ -15,6 +15,18 @@ pnpm dev
 pnpm test               
 ```
 
+## Test Cases
+- Register new user
+- user login
+- Reject request without token
+- Create task with valid auth
+- Checking validation with task title
+- get all tasks
+- failure testing of get tasks by id
+- get tasks by id
+- update task
+- delete task
+
 ## Endpoints
 
 ### Auth

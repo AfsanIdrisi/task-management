@@ -1,9 +1,9 @@
 # Task Dashboard — Full Stack Technical Assignment
-
 Monorepo with Turborepo containing a React frontend (Step 1) and Express API (Step 2).
 
 ## Repo Structure
 
+We have 3 readme's for setup see the internal readme in web and api folder 
 ```
 ├── apps/
 │   ├── web/         
@@ -17,12 +17,26 @@ Monorepo with Turborepo containing a React frontend (Step 1) and Express API (St
 └── turbo.json
 ```
 
-## Quick Start
+## Quick Start (If fails go for Individual Start see the next step)
 
 ```bash
 pnpm install
 pnpm dev
 ```
+
+## Start Apps Individually
+
+```bash
+cd apps/web
+pnpm install
+pnpm dev
+
+cd apps/api
+pnpm install
+pnpm dev
+
+```
+
 
 This starts both apps in parallel:
 - **Frontend:** http://localhost:5173
